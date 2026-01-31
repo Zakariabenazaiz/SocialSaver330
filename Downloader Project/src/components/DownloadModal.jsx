@@ -7,6 +7,7 @@ function DownloadModal({ platform, onClose }) {
     const [downloadStatus, setDownloadStatus] = useState('idle'); // idle, loading, success, error
     const [downloadUrl, setDownloadUrl] = useState(null);
     const [downloadFilename, setDownloadFilename] = useState('');
+    const [errorMessage, setErrorMessage] = useState('');
 
     const handleDownload = async () => {
         if (!url.trim()) {
