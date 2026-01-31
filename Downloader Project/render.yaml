@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: social-downloader-backend
+    env: node
+    rootDir: server
+    buildCommand: npm install
+    startCommand: node index.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: TELEGRAM_TOKEN
+        sync: false # User will need to paste this in Render UI
+      - key: PORT
+        value: 10000

@@ -1,0 +1,111 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ============================================
+   HEADER
+   ============================================ */
+.header {
+  padding: var(--spacing-xl) 0 var(--spacing-lg);
+  text-align: center;
+  animation: fadeIn 0.8s ease;
+}
+
+.logo {
+  font-size: var(--font-size-5xl);
+  font-weight: 800;
+  margin-bottom: var(--spacing-sm);
+  letter-spacing: -0.03em;
+}
+
+.tagline {
+  font-size: var(--font-size-lg);
+  color: var(--text-secondary);
+  font-weight: 400;
+  margin-bottom: var(--spacing-lg);
+}
+
+.mobile-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #0088cc 0%, #00aaff 100%);
+  color: white;
+  text-decoration: none;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: var(--font-size-base);
+  margin-top: var(--spacing-md);
+  box-shadow: 0 4px 15px rgba(0, 136, 204, 0.3);
+  transition: all var(--transition-base);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.mobile-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 136, 204, 0.4);
+  filter: brightness(1.1);
+}
+
+.mobile-btn svg {
+  font-size: 1.1em;
+}
+
+/* ============================================
+   MAIN CONTENT
+   ============================================ */
+.main-content {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-lg) 0;
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+.footer {
+  padding: var(--spacing-lg) 0;
+  text-align: center;
+  border-top: 1px solid var(--glass-border);
+  background: var(--bg-secondary);
+}
+
+.footer p {
+  font-size: var(--font-size-sm);
+  color: var(--text-dim);
+}
+
+.footer-link {
+  color: var(--text-primary);
+  text-decoration: none;
+  font-weight: 600;
+  transition: all var(--transition-base);
+  border-bottom: 1px solid transparent;
+}
+
+.footer-link:hover {
+  color: var(--color-tiktok);
+  border-bottom-color: var(--color-tiktok);
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 768px) {
+  .header {
+    padding: var(--spacing-lg) 0 var(--spacing-md);
+  }
+
+  .logo {
+    font-size: var(--font-size-4xl);
+  }
+
+  .tagline {
+    font-size: var(--font-size-base);
+  }
+}
